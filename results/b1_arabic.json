@@ -1,0 +1,302 @@
+{
+ "fonts": {
+  "tahoma.ttf": {
+   "held_out": false,
+   "accuracy": 1.0,
+   "errors": 0,
+   "cells": 144,
+   "words_found": "8/8",
+   "rotation_found": 0
+  },
+  "arial.ttf": {
+   "held_out": false,
+   "accuracy": 1.0,
+   "errors": 0,
+   "cells": 144,
+   "words_found": "8/8",
+   "rotation_found": 0
+  },
+  "segoeui.ttf": {
+   "held_out": false,
+   "accuracy": 1.0,
+   "errors": 0,
+   "cells": 144,
+   "words_found": "8/8",
+   "rotation_found": 0
+  },
+  "tahomabd.ttf": {
+   "held_out": true,
+   "accuracy": 0.9861111111111112,
+   "errors": 2,
+   "cells": 144,
+   "words_found": "8/8",
+   "rotation_found": 0
+  },
+  "segoeuib.ttf": {
+   "held_out": true,
+   "accuracy": 0.9791666666666666,
+   "errors": 3,
+   "cells": 144,
+   "words_found": "7/8",
+   "rotation_found": 0
+  },
+  "majalla.ttf": {
+   "held_out": true,
+   "accuracy": 0.9722222222222222,
+   "errors": 4,
+   "cells": 144,
+   "words_found": "8/8",
+   "rotation_found": 0
+  },
+  "arabtype.ttf": {
+   "held_out": true,
+   "accuracy": 0.9166666666666666,
+   "errors": 12,
+   "cells": 144,
+   "words_found": "8/8",
+   "rotation_found": 0
+  }
+ },
+ "error_kinds": {
+  "same body, wrong dots": 3,
+  "wrong body": 18
+ },
+ "cell_size_sweep": {
+  "arial.ttf": {
+   "64": {
+    "accuracy": 1.0,
+    "errors": 0,
+    "errors_from_lost_dots": 0,
+    "words_found": "8/8"
+   },
+   "48": {
+    "accuracy": 1.0,
+    "errors": 0,
+    "errors_from_lost_dots": 0,
+    "words_found": "8/8"
+   },
+   "40": {
+    "accuracy": 0.972,
+    "errors": 4,
+    "errors_from_lost_dots": 0,
+    "words_found": "8/8"
+   },
+   "34": {
+    "accuracy": 0.986,
+    "errors": 2,
+    "errors_from_lost_dots": 0,
+    "words_found": "8/8"
+   },
+   "30": {
+    "accuracy": 1.0,
+    "errors": 0,
+    "errors_from_lost_dots": 0,
+    "words_found": "8/8"
+   },
+   "26": {
+    "accuracy": 0.917,
+    "errors": 12,
+    "errors_from_lost_dots": 11,
+    "words_found": "7/8"
+   },
+   "22": {
+    "accuracy": 0.958,
+    "errors": 6,
+    "errors_from_lost_dots": 2,
+    "words_found": "8/8"
+   }
+  },
+  "tahomabd.ttf": {
+   "64": {
+    "accuracy": 0.986,
+    "errors": 2,
+    "errors_from_lost_dots": 0,
+    "words_found": "8/8"
+   },
+   "48": {
+    "accuracy": 0.903,
+    "errors": 14,
+    "errors_from_lost_dots": 2,
+    "words_found": "5/8"
+   },
+   "40": {
+    "accuracy": 1.0,
+    "errors": 0,
+    "errors_from_lost_dots": 0,
+    "words_found": "8/8"
+   },
+   "34": {
+    "accuracy": 0.965,
+    "errors": 5,
+    "errors_from_lost_dots": 5,
+    "words_found": "5/8"
+   },
+   "30": {
+    "accuracy": 0.938,
+    "errors": 9,
+    "errors_from_lost_dots": 3,
+    "words_found": "6/8"
+   },
+   "26": {
+    "accuracy": 0.819,
+    "errors": 26,
+    "errors_from_lost_dots": 13,
+    "words_found": "3/8"
+   },
+   "22": {
+    "accuracy": 0.771,
+    "errors": 33,
+    "errors_from_lost_dots": 6,
+    "words_found": "4/8"
+   }
+  }
+ },
+ "blur_sweep": {
+  "arial.ttf": {
+   "0": {
+    "accuracy": 1.0,
+    "errors": 0,
+    "errors_from_lost_dots": 0,
+    "words_found": "8/8"
+   },
+   "1.0": {
+    "accuracy": 1.0,
+    "errors": 0,
+    "errors_from_lost_dots": 0,
+    "words_found": "8/8"
+   },
+   "1.5": {
+    "accuracy": 1.0,
+    "errors": 0,
+    "errors_from_lost_dots": 0,
+    "words_found": "8/8"
+   },
+   "2.0": {
+    "accuracy": 0.986,
+    "errors": 2,
+    "errors_from_lost_dots": 0,
+    "words_found": "7/8"
+   },
+   "2.5": {
+    "accuracy": 0.819,
+    "errors": 26,
+    "errors_from_lost_dots": 3,
+    "words_found": "1/8"
+   },
+   "3.0": {
+    "accuracy": 0.542,
+    "errors": 66,
+    "errors_from_lost_dots": 28,
+    "words_found": "1/8"
+   }
+  },
+  "tahomabd.ttf": {
+   "0": {
+    "accuracy": 0.986,
+    "errors": 2,
+    "errors_from_lost_dots": 0,
+    "words_found": "8/8"
+   },
+   "1.0": {
+    "accuracy": 0.931,
+    "errors": 10,
+    "errors_from_lost_dots": 0,
+    "words_found": "7/8"
+   },
+   "1.5": {
+    "accuracy": 0.736,
+    "errors": 38,
+    "errors_from_lost_dots": 6,
+    "words_found": "3/8"
+   },
+   "2.0": {
+    "accuracy": 0.562,
+    "errors": 63,
+    "errors_from_lost_dots": 21,
+    "words_found": "3/8"
+   },
+   "2.5": {
+    "accuracy": 0.444,
+    "errors": 80,
+    "errors_from_lost_dots": 38,
+    "words_found": "1/8"
+   },
+   "3.0": {
+    "accuracy": 0.299,
+    "errors": 101,
+    "errors_from_lost_dots": 44,
+    "words_found": "0/8"
+   }
+  }
+ },
+ "rotation": {
+  "0": {
+   "words_found": "7/8",
+   "rotation_step": 0
+  },
+  "30": {
+   "words_found": "8/8",
+   "rotation_step": 0
+  },
+  "90": {
+   "words_found": "7/8",
+   "rotation_step": 3
+  },
+  "150": {
+   "words_found": "8/8",
+   "rotation_step": 2
+  },
+  "180": {
+   "words_found": "7/8",
+   "rotation_step": 2
+  },
+  "270": {
+   "words_found": "7/8",
+   "rotation_step": 1
+  },
+  "320": {
+   "words_found": "7/8",
+   "rotation_step": 0
+  }
+ },
+ "top_confusions": [
+  [
+   "ص->س",
+   5
+  ],
+  [
+   "ه->ض",
+   4
+  ],
+  [
+   "ه->ت",
+   4
+  ],
+  [
+   "ت->ث",
+   3
+  ],
+  [
+   "ن->ز",
+   3
+  ],
+  [
+   "ق->ث",
+   1
+  ],
+  [
+   "د->ه",
+   1
+  ]
+ ],
+ "templates_fonts": [
+  "arial.ttf",
+  "arialbd.ttf",
+  "tahoma.ttf",
+  "times.ttf",
+  "timesbd.ttf",
+  "segoeui.ttf",
+  "micross.ttf",
+  "cour.ttf"
+ ]
+}

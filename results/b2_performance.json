@@ -1,0 +1,14 @@
+{
+ "grid": "16x16",
+ "words": 10,
+ "grids_tested": 50,
+ "exact_search_ms": {
+  "median": 0.8447500877082348,
+  "max": 2.827099524438381
+ },
+ "with_tolerant_pass_ms": {
+  "median": 1.87255023047328,
+  "max": 5.284800194203854
+ },
+ "frame_budget_ms_at_30fps": 33.3
+}

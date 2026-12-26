@@ -1,0 +1,277 @@
+{
+ "cell_size": [
+  {
+   "cell_px": 40,
+   "detected": true,
+   "accuracy": 0.98,
+   "words": 8,
+   "reproj_px": 0.35
+  },
+  {
+   "cell_px": 32,
+   "detected": true,
+   "accuracy": 1.0,
+   "words": 8,
+   "reproj_px": 0.35
+  },
+  {
+   "cell_px": 24,
+   "detected": true,
+   "accuracy": 0.98,
+   "words": 8,
+   "reproj_px": 0.38
+  },
+  {
+   "cell_px": 20,
+   "detected": true,
+   "accuracy": 0.98,
+   "words": 8,
+   "reproj_px": 0.51
+  },
+  {
+   "cell_px": 18,
+   "detected": true,
+   "accuracy": 0.93,
+   "words": 7,
+   "reproj_px": 0.52
+  },
+  {
+   "cell_px": 16,
+   "detected": false,
+   "accuracy": 0.0,
+   "words": 0,
+   "reproj_px": null
+  },
+  {
+   "cell_px": 14,
+   "detected": false,
+   "accuracy": 0.0,
+   "words": 0,
+   "reproj_px": null
+  },
+  {
+   "cell_px": 12,
+   "detected": false,
+   "accuracy": 0.0,
+   "words": 0,
+   "reproj_px": null
+  },
+  {
+   "cell_px": 10,
+   "detected": false,
+   "accuracy": 0.0,
+   "words": 0,
+   "reproj_px": null
+  }
+ ],
+ "tilt": [
+  {
+   "deg": 0,
+   "detected": true,
+   "accuracy": 1.0,
+   "words": 8,
+   "reproj_px": 0.72
+  },
+  {
+   "deg": 15,
+   "detected": true,
+   "accuracy": 0.99,
+   "words": 8,
+   "reproj_px": 0.46
+  },
+  {
+   "deg": 30,
+   "detected": true,
+   "accuracy": 0.99,
+   "words": 8,
+   "reproj_px": 0.46
+  },
+  {
+   "deg": 45,
+   "detected": true,
+   "accuracy": 1.0,
+   "words": 8,
+   "reproj_px": 1.1
+  },
+  {
+   "deg": 55,
+   "detected": true,
+   "accuracy": 0.97,
+   "words": 8,
+   "reproj_px": 2.14
+  },
+  {
+   "deg": 60,
+   "detected": true,
+   "accuracy": 0.96,
+   "words": 7,
+   "reproj_px": 1.25
+  },
+  {
+   "deg": 65,
+   "detected": false,
+   "accuracy": 0.0,
+   "words": 0,
+   "reproj_px": null
+  },
+  {
+   "deg": 70,
+   "detected": false,
+   "accuracy": 0.0,
+   "words": 0,
+   "reproj_px": null
+  },
+  {
+   "deg": 75,
+   "detected": true,
+   "accuracy": 0.71,
+   "words": 4,
+   "reproj_px": 1.7
+  }
+ ],
+ "rotation": [
+  {
+   "deg": 0,
+   "detected": true,
+   "accuracy": 1.0,
+   "words": 8,
+   "reproj_px": 0.72
+  },
+  {
+   "deg": 30,
+   "detected": true,
+   "accuracy": 1.0,
+   "words": 8,
+   "reproj_px": 0.65
+  },
+  {
+   "deg": 60,
+   "detected": true,
+   "accuracy": 1.0,
+   "words": 8,
+   "reproj_px": 1.07
+  },
+  {
+   "deg": 90,
+   "detected": true,
+   "accuracy": 1.0,
+   "words": 8,
+   "reproj_px": 1.12
+  },
+  {
+   "deg": 120,
+   "detected": true,
+   "accuracy": 1.0,
+   "words": 8,
+   "reproj_px": 1.38
+  },
+  {
+   "deg": 150,
+   "detected": true,
+   "accuracy": 0.99,
+   "words": 8,
+   "reproj_px": 1.64
+  },
+  {
+   "deg": 180,
+   "detected": true,
+   "accuracy": 1.0,
+   "words": 8,
+   "reproj_px": 1.47
+  },
+  {
+   "deg": 210,
+   "detected": true,
+   "accuracy": 1.0,
+   "words": 8,
+   "reproj_px": 1.63
+  },
+  {
+   "deg": 240,
+   "detected": true,
+   "accuracy": 0.99,
+   "words": 8,
+   "reproj_px": 1.39
+  },
+  {
+   "deg": 270,
+   "detected": true,
+   "accuracy": 1.0,
+   "words": 8,
+   "reproj_px": 1.13
+  },
+  {
+   "deg": 300,
+   "detected": true,
+   "accuracy": 1.0,
+   "words": 8,
+   "reproj_px": 1.07
+  },
+  {
+   "deg": 330,
+   "detected": true,
+   "accuracy": 0.99,
+   "words": 8,
+   "reproj_px": 0.65
+  }
+ ],
+ "confusions": {
+  "condition": "horizontal motion blur 9, 11, 13 px",
+  "cells": 732,
+  "errors": 212,
+  "top_pairs": [
+   [
+    "D",
+    "O",
+    25
+   ],
+   [
+    "I",
+    "X",
+    24
+   ],
+   [
+    "V",
+    "W",
+    16
+   ],
+   [
+    "G",
+    "Q",
+    14
+   ],
+   [
+    "R",
+    "N",
+    12
+   ],
+   [
+    "G",
+    "S",
+    10
+   ],
+   [
+    "N",
+    "W",
+    10
+   ],
+   [
+    "P",
+    "F",
+    8
+   ]
+  ]
+ },
+ "tracking_reprojection": {
+  "no_hand": {
+   "frames": 216,
+   "median_px": 1.75,
+   "p95_px": 2.91
+  },
+  "with_hand": {
+   "frames": 80,
+   "median_px": 2.44,
+   "p95_px": 3.2
+  }
+ }
+}

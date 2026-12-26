@@ -1,0 +1,94 @@
+{
+  "total_snapshots": 7,
+  "detected_count": 5,
+  "mean_letter_accuracy": 0.984,
+  "min_letter_accuracy": 0.96,
+  "max_letter_accuracy": 1.0,
+  "mean_words_found": 8.0,
+  "min_cell_px": 23.8,
+  "max_cell_px": 49.5,
+  "snapshots": [
+    {
+      "file": "snap_20261223_113322.png",
+      "detected": true,
+      "grid_size": "10x10",
+      "rotation_deg": 0,
+      "est_cell_px": 23.8,
+      "letter_accuracy": 0.96,
+      "words_found": 8,
+      "words_total": 9,
+      "doubtful_words": [
+        "MATRIX"
+      ],
+      "not_found_words": [
+        "ROBOT"
+      ]
+    },
+    {
+      "file": "snap_20261223_113458.png",
+      "detected": true,
+      "grid_size": "10x10",
+      "rotation_deg": 0,
+      "est_cell_px": 49.5,
+      "letter_accuracy": 0.99,
+      "words_found": 8,
+      "words_total": 9,
+      "doubtful_words": [],
+      "not_found_words": [
+        "ROBOT"
+      ]
+    },
+    {
+      "file": "snap_20261223_113811.png",
+      "detected": false
+    },
+    {
+      "file": "snap_20261223_113946.png",
+      "detected": true,
+      "grid_size": "10x10",
+      "rotation_deg": 90,
+      "est_cell_px": 28.8,
+      "letter_accuracy": 0.98,
+      "words_found": 8,
+      "words_total": 9,
+      "doubtful_words": [
+        "MATRIX"
+      ],
+      "not_found_words": [
+        "ROBOT"
+      ]
+    },
+    {
+      "file": "snap_20261223_115347.png",
+      "detected": true,
+      "grid_size": "10x10",
+      "rotation_deg": 270,
+      "est_cell_px": 29.2,
+      "letter_accuracy": 0.99,
+      "words_found": 8,
+      "words_total": 9,
+      "doubtful_words": [],
+      "not_found_words": [
+        "ROBOT"
+      ]
+    },
+    {
+      "file": "snap_20261223_115412.png",
+      "detected": true,
+      "grid_size": "10x10",
+      "rotation_deg": 180,
+      "est_cell_px": 26.8,
+      "letter_accuracy": 1.0,
+      "words_found": 8,
+      "words_total": 9,
+      "doubtful_words": [],
+      "not_found_words": [
+        "ROBOT"
+      ]
+    },
+    {
+      "file": "snap_20261223_115758.png",
+      "detected": false
+    }
+  ]
+}
